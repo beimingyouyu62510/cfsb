@@ -116,7 +116,7 @@ proxy-providers:
   proxy:
     type: http
     url: "https://gist.githubusercontent.com/beimingyouyu62510/4819e7d7fdd17fc3f905c89ad104ea46/raw/3aee31ea665eb6b7525e3e6dc5058d42b4d2ffa6/all.yaml"
-    path: proxy_provider/proxy.yaml
+    path: proxy_provider/proxy1.yaml
     interval: 86400
     health-check:
       enable: true
