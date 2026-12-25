@@ -11,5 +11,3 @@ proxies:
       path: /?ed=2560
       headers:
         Host: git01.jisucf.cloudns.biz
-  - {name: CF官方优选1, server: 104.17.97.5, port: 443, type: vless, uuid: bd9f6ccd-7c25-48f7-8f72-076dff0e9c93, tls: true, skip-cert-verify: false, servername: cfsc.3xxx.de5.net, client-fingerprint: chrome, network: ws, ws-opts: {path: /, headers: {Host: cfsc.3xxx.de5.net}}}
-  - {name: SG 链式SOCKS5代理, server: cfsc.3xxx.de5.net, port: 443, type: vless, uuid: bd9f6ccd-7c25-48f7-8f72-076dff0e9c93, tls: true, skip-cert-verify: false, servername: cfsc.3xxx.de5.net, client-fingerprint: chrome, network: ws, ws-opts: {path: /video/GUZNH0YGQV4PRAxRXl4BGkoVWEsDRVxMXVIUXkQTQwBLBlsEBkYVREYCEBdaWBFWFxcWW1ZWHgwHFR4PWFhFEAgHXQAbWRsFVEoBVhhRTVYYBUEeF11bShIVFw5UBwIdTQ==, headers: {Host: cfsc.3xxx.de5.net}}}
