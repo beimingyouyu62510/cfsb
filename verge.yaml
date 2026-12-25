@@ -113,6 +113,12 @@ BaseProvider: &BaseProvider
 
 # 十二、代理订阅组（完全保留原样）
 proxy-providers:
+  我的节点:
+    <<: *BaseProvider
+    url: "https://cfsc.3xxx.de5.net/sub?token=9de9f3a8d433b04d5211e7fcad2a2377&clash"
+    path: proxy_provider/edgetunnel.yaml
+    override:
+      additional-prefix: "[自建] "
   proxy:
     type: http
     url: "https://raw.githubusercontent.com/beimingyouyu62510/cfsb/refs/heads/main/nodes.yaml"
