@@ -107,7 +107,7 @@ BaseProvider: &BaseProvider
   proxy: 订阅下载
   health-check:
     enable: true
-    url: 'https://cp.cloudflare.com/generate_204'
+    url: 'https://www.gstatic.com/generate_204'
     interval: 300
     timeout: 3000
 
@@ -126,7 +126,7 @@ proxy-providers:
     interval: 86400
     health-check:
       enable: true
-      url: https://cp.cloudflare.com
+      url: https://www.gstatic.com/generate_204
       interval: 300
       timeout: 1000
       tolerance: 100
@@ -159,7 +159,7 @@ proxy-groups:
 
   - name: 自动选择
     type: url-test
-    url: "https://cp.cloudflare.com/generate_204"
+    url: "https://www.gstatic.com/generate_204"
     interval: 300
     include-all-providers: true
 
@@ -170,19 +170,19 @@ proxy-groups:
   - name: 负载均衡
     type: load-balance
     strategy: round-robin
-    url: "https://cp.cloudflare.com/generate_204"
+    url: "https://www.gstatic.com/generate_204"
     interval: 300
     include-all-providers: true
 
   - name: 故障转移
     type: fallback
-    url: "https://cp.cloudflare.com/generate_204"
+    url: "https://www.gstatic.com/generate_204"
     interval: 300
     include-all-providers: true
 
   - name: 其他节点
     type: fallback
-    url: "https://cp.cloudflare.com/generate_204"
+    url: "https://www.gstatic.com/generate_204"
     interval: 300
     filter: *FilterEU
     include-all-providers: true
